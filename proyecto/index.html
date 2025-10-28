@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestor de Hábitos Saludables</title>
+  <link rel="stylesheet" href="diseño.css">
+</head>
+<body>
+  <header>
+    <h1>🌿 Gestor de Hábitos Saludables</h1>
+    <nav>
+      <ul>
+        <li><a href="#registro">Registrar</a></li>
+        <li><a href="#tabla">Progreso</a></li>
+        <li><a href="#consejos">Consejos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="registro">
+      <h2>Registrar Hábito</h2>
+      <form>
+        <label for="habito">Hábito:</label>
+        <input type="text" id="habito" placeholder="Ej. Tomar agua" required>
+
+        <label for="frecuencia">Frecuencia:</label>
+        <select id="frecuencia">
+          <option value="diario">Diario</option>
+          <option value="semanal">Semanal</option>
+          <option value="mensual">Mensual</option>
+        </select>
+
+        <button type="submit">Añadir</button>
+      </form>
+    </section>
+
+    <section id="tabla">
+      <h2>Tu progreso</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Hábito</th>
+            <th>Frecuencia</th>
+            <th>Estado</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+
+      <div class="progreso">
+        <div id="barra"></div>
+      </div>
+      <p id="porcentaje">0%</p>
+    </section>
+
+    <section id="consejos">
+      <h2>Consejos Saludables</h2>
+      <ul>
+        <li>🥗 Empieza con metas pequeñas.</li>
+        <li>🧘‍♀️ Sé constante y paciente.</li>
+        <li>💧 Cuida tu descanso y tu hidratación.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 HealthyHabits - Creado por María Fernanda Álvarez García 💚</p>
+  </footer>
+
+  <script src="logica.js"></script>
+</body>
+</html>
